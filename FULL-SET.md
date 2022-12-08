@@ -4,8 +4,6 @@ Here's everything:
 
 START WITH NETWORKING:
 
-VPC:
-
 - Create new VPC
 - Name is FINALVPC
 - Create subnets, one public (10.10.10.0/24) and one private (10.10.15.0/24). Select their availability zones too (us-east-1a)
