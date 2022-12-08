@@ -13,3 +13,4 @@ VPC:
 - Click on the IGW and attach to VPC: FINALVPC
 - Go to route tables: Create route table FINALPUBLICROUTETABLE, FINALPRIVATESUBNET, choose VPC
 - Select FINALPUBLICROUTETABLE and go to subnet associations. Edit them and choose the correct subnet to link with. Same with Private.
+- Edit the routes on the public subnet and allow internet traffic by adding destination 0.0.0.0/0 and target IGW
