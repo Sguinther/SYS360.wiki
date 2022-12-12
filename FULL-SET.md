@@ -60,3 +60,21 @@ CHECK RULES:
 - SSH from jumpbox to database should work: 
 
 ![connectionssh](https://user-images.githubusercontent.com/65420134/206971741-0186f5fa-daa9-43c4-af11-fabca1fdfab0.PNG)
+
+SECURITY GROUPS:
+
+WEB:
+
+![websec](https://user-images.githubusercontent.com/65420134/206971973-fa1fe6c6-0612-4a6b-ad83-f488974f40a2.PNG)
+
+JUMPBOX:
+
+![jumpsec](https://user-images.githubusercontent.com/65420134/206972368-4c4c5b6b-89eb-4b46-9eec-a3c6b4adfb9e.PNG)
+
+PRIVATE:
+
+![privatesec](https://user-images.githubusercontent.com/65420134/206972343-2622ec9b-cda1-4572-a8c2-180903ca37cd.PNG)
+
+
+
+
