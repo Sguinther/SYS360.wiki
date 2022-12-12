@@ -43,3 +43,10 @@ EC2:
    - set up php and httpd: sudo yum install httpd, systemctl enable httpd, systemctl start httpd, same w php
 - Create new, FINAL-PRIVATE-EC2, VPC = FINALVPC, Subnet = FINALPRIVATESUBNET, Key pair = FINALKEY
 - Create new, FINAL-JUMP-EC2, VPC = FINALVPC, Subnet = FINALPUBLICSUBNET, Key pair = FINALKEY
+
+- Make sure that everything can connect, need to scp key files to jump box:
+   - scp -i FINALKEY.pem FINALKEY.pem ec2-user@IP: 
+- SSH from jump to private subnet should look like this:
+
+![connectionssh](https://user-images.githubusercontent.com/65420134/206971085-0e438ff2-f254-4dd9-b020-ad373c9491c8.PNG)
+
