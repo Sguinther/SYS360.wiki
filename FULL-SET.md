@@ -6,16 +6,38 @@ START WITH NETWORKING:
 
 - Create new VPC
 - Name is FINALVPC
+
+![vpc](https://user-images.githubusercontent.com/65420134/206970632-f226ba29-1baf-4177-9b05-76b56714f8b9.PNG)
+
 - Create subnets, one public (10.10.10.0/24) and one private (10.10.15.0/24). Select their availability zones too (us-east-1a)
+
+![subnets](https://user-images.githubusercontent.com/65420134/206970684-20404dfb-34b1-461b-815f-ce5760a375d2.PNG)
+
 - Create internet gateway: FINALIGW
 - Click on the IGW and attach to VPC: FINALVPC
+
+![finaligw](https://user-images.githubusercontent.com/65420134/206970430-02c3dbc8-68cf-42f0-9c80-cb6b01c557cd.PNG)
+
 - Go to route tables: Create route table FINALPUBLICROUTETABLE, FINALPRIVATESUBNET, choose VPC
 - Select FINALPUBLICROUTETABLE and go to subnet associations. Edit them and choose the correct subnet to link with. Same with Private.
+
+![finalpublicroutes](https://user-images.githubusercontent.com/65420134/206970541-803bc7c6-b725-4fee-b540-a04674e7fd73.PNG)
+![finalprivateroutes](https://user-images.githubusercontent.com/65420134/206970504-b2157bb7-0f8e-44f9-8a65-60c574db75bd.PNG)
+
 - Edit the routes on the public subnet and allow internet traffic by adding destination 0.0.0.0/0 and target IGW
 - Go to NAT gateways, make new, FINALNAT, link to public subnet. 
+
+![finalnat](https://user-images.githubusercontent.com/65420134/206970475-adb4ba84-f07e-46b9-9b2e-bb87ac4405f0.PNG)
+
 - Edit private routing table to send all (0.0.0.0/0) to the NAT Gateway. 
 
+![finalprivateroutes](https://user-images.githubusercontent.com/65420134/206970504-b2157bb7-0f8e-44f9-8a65-60c574db75bd.PNG)
+
+
 EC2:
+
+![INSTANCES](https://user-images.githubusercontent.com/65420134/206970600-4c2a83fc-be4b-4dd0-a275-99a42a693d48.PNG)
+
 
 - Create new, EC2-WEB-FINAL, VPC = FINALVPC, Subnet = FINALPUBLICSUBNET, key pair = FINALKEY
    - set up php and httpd: sudo yum install httpd, systemctl enable httpd, systemctl start httpd, same w php
