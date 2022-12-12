@@ -13,9 +13,11 @@ START WITH NETWORKING:
 - Select FINALPUBLICROUTETABLE and go to subnet associations. Edit them and choose the correct subnet to link with. Same with Private.
 - Edit the routes on the public subnet and allow internet traffic by adding destination 0.0.0.0/0 and target IGW
 - Go to NAT gateways, make new, FINALNAT, link to public subnet. 
+- Edit private routing table to send all (0.0.0.0/0) to the NAT Gateway. 
 
 EC2:
 
 - Create new, EC2-WEB-FINAL, VPC = FINALVPC, Subnet = FINALPUBLICSUBNET, key pair = FINALKEY
+   - set up php and httpd: sudo yum install httpd, systemctl enable httpd, systemctl start httpd, same w php
 - Create new, FINAL-PRIVATE-EC2, VPC = FINALVPC, Subnet = FINALPRIVATESUBNET, Key pair = FINALKEY
 - Create new, FINAL-JUMP-EC2, VPC = FINALVPC, Subnet = FINALPUBLICSUBNET, Key pair = FINALKEY
