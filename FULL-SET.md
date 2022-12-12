@@ -75,8 +75,40 @@ JUMPBOX:
 
 PRIVATE:
 
-![privatesec](https://user-images.githubusercontent.com/65420134/206972343-2622ec9b-cda1-4572-a8c2-180903ca37cd.PNG)
+![dbrukes](https://user-images.githubusercontent.com/65420134/206994338-6d98802c-617f-4c8f-a03b-d482af648cc3.PNG)
 
+
+Wordpress:
+
+INSTALL:
+
+on web server:
+- wget https://wordpress.org/latest.tar.gz
+- tar -xzf latest.tar.gz
+- cp wordpress/wp-config-sample.php wordpress/wp-config.php
+- sudo cp wordpress/wp-config-sample.php wordpress/wp-config.php
+- cp -r wordpress/* /var/www/html/
+- sudo vim /etc/httpd/conf/httpd.conf
+- AllowOveride All in /var/www/html
+- sudo chown -R apache /var/www
+- sudo chgrp -R apache /var/www
+- sudo chmod 2775 /var/www 
+- find /var/www -type d -exec sudo chmod 2775 {} \;
+- restart httpd
+
+on db server:
+ - sudo systemctl start mariadb
+ - mysql -u root -p
+ - CREATE USER 'wordpress-user'@'localhost' IDENTIFIED BY 'password';
+ - CREATE DATABASE `wordpress-db`;
+ - GRANT ALL PRIVILEGES ON `wordpress-db`.* TO "wordpress-user"@"localhost";
+ - FLUSH PRIVILEGES;
+ - exit
+
+
+![wp](https://user-images.githubusercontent.com/65420134/206994390-a00d89f7-3b0d-4bb0-a96d-f3c74576c80f.PNG)
+
+![wpconf](https://user-images.githubusercontent.com/65420134/206994402-ac7339fa-4a61-4fe4-81a5-b1b567ae51f6.PNG)
 
 
 
