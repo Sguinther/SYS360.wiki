@@ -67,6 +67,8 @@ WEB:
 
 ![websec](https://user-images.githubusercontent.com/65420134/206971973-fa1fe6c6-0612-4a6b-ad83-f488974f40a2.PNG)
 
+- took out 22, needed it for testing and config while taking SCs
+
 JUMPBOX:
 
 ![jumpsec](https://user-images.githubusercontent.com/65420134/206972368-4c4c5b6b-89eb-4b46-9eec-a3c6b4adfb9e.PNG)
