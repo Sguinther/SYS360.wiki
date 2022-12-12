@@ -50,3 +50,13 @@ EC2:
 
 ![connectionssh](https://user-images.githubusercontent.com/65420134/206971085-0e438ff2-f254-4dd9-b020-ad373c9491c8.PNG)
 
+
+CHECK RULES:
+
+- SSH from web server to database server should fail: 
+
+![failedssh](https://user-images.githubusercontent.com/65420134/206971563-dbce17ad-8305-4da3-ba57-39584ba215ec.PNG)
+
+- SSH from jumpbox to database should work: 
+
+![connectionssh](https://user-images.githubusercontent.com/65420134/206971741-0186f5fa-daa9-43c4-af11-fabca1fdfab0.PNG)
