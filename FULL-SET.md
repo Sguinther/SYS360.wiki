@@ -110,5 +110,7 @@ on db server:
 
 ![wpconf](https://user-images.githubusercontent.com/65420134/206994402-ac7339fa-4a61-4fe4-81a5-b1b567ae51f6.PNG)
 
+APP LINK: https://54.225.69.54/index.php
+
 
 
