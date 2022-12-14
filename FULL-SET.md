@@ -112,7 +112,7 @@ on db server:
 
 
 
-APP LINK: https://54.225.69.54/index.php
+APP LINK: https://54.225.69.54
 
 
 
