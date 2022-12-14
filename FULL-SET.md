@@ -99,9 +99,9 @@ on web server:
 on db server:
  - sudo systemctl start mariadb
  - mysql -u root -p
- - CREATE USER 'wordpress-user'@'localhost' IDENTIFIED BY 'password';
+ - CREATE USER 'wordpress-user'@'10.10.10.105' IDENTIFIED BY 'password';
  - CREATE DATABASE `wordpress-db`;
- - GRANT ALL PRIVILEGES ON `wordpress-db`.* TO "wordpress-user"@"localhost";
+ - GRANT ALL PRIVILEGES ON `wordpress-db`.* TO "wordpress-user"@"10.10.10.105";
  - FLUSH PRIVILEGES;
  - exit
 
