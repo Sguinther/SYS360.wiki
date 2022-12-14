@@ -113,7 +113,7 @@ on db server:
 ![wp](https://user-images.githubusercontent.com/65420134/207695045-29eed319-702e-4dfe-ab17-1ba462d4b172.PNG)
 
 
-APP LINK: 54.225.69.54
+APP LINK: http://54.225.69.54
 
 Open this ip in a browser, idk why but link format doesn't work
 
