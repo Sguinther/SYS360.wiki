@@ -110,9 +110,12 @@ on db server:
 
 ![newconfig](https://user-images.githubusercontent.com/65420134/207693064-63ddcd33-2685-424a-af3e-e2f30c91fbea.PNG)
 
+![wp](https://user-images.githubusercontent.com/65420134/207695045-29eed319-702e-4dfe-ab17-1ba462d4b172.PNG)
 
 
-APP LINK: https://54.225.69.54
+APP LINK: 54.225.69.54
+
+Open this ip in a browser, idk why but link format doesn't work
 
 
 
