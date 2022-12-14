@@ -108,7 +108,9 @@ on db server:
 
 ![wp](https://user-images.githubusercontent.com/65420134/206994390-a00d89f7-3b0d-4bb0-a96d-f3c74576c80f.PNG)
 
-![wpconf](https://user-images.githubusercontent.com/65420134/206994402-ac7339fa-4a61-4fe4-81a5-b1b567ae51f6.PNG)
+![newconfig](https://user-images.githubusercontent.com/65420134/207693064-63ddcd33-2685-424a-af3e-e2f30c91fbea.PNG)
+
+
 
 APP LINK: https://54.225.69.54/index.php
 
