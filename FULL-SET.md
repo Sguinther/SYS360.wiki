@@ -115,7 +115,7 @@ on db server:
 
 APP LINK: http://54.225.69.54
 
-Open this ip in a browser, idk why but link format doesn't work
+
 
 
 
