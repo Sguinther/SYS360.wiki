@@ -152,3 +152,18 @@ Create new trail, management and insight events.
 
 Wait fifteen for logs to come in:
 
+Go to your trail and find the logs under the correct availability zone and date in its s3 bucket. Open them in your browser and you will see logs like so:
+
+![acl1](https://user-images.githubusercontent.com/65420134/207948402-9361ac54-0998-482d-8b8e-12ac4bf37e22.PNG)
+
+![acl2](https://user-images.githubusercontent.com/65420134/207948424-a1c45db7-afda-42f7-a889-c2fd29cd9cfe.PNG)
+
+![acl3](https://user-images.githubusercontent.com/65420134/207948439-59cdbae7-3f44-479d-8c88-b413d9415f4e.PNG)
+
+
+All three of these are logs pertaining to the access of an s3 bucket, most likely due to the creation of the cloud trail and me messing around in the console with the buckets. 
+
+Overall the interfaces for aws make the process of deployment and monitoring streamlined, you just need to understand what is going on. 
+
+
+
