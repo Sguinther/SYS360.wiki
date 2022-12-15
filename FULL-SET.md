@@ -115,7 +115,33 @@ on db server:
 
 APP LINK: http://54.225.69.54
 
+Monitoring:
+
+FOR WEB SERVER AND DB:
+
+Under actions, enable detailed monitoring. 
+
+Under CloudWatch:
+
+- Go to metrics
+- under metrics find EC2
+- Under EC2 search CPUUtilization in the search bar in the metrics tab.
+- Check the three instances made 
+- Profit:
+
+![cpu](https://user-images.githubusercontent.com/65420134/207933333-6439a5b2-7115-4f66-b0b1-d17cde62470a.PNG)
+
+Alarms:
+
+- Go to cloudtrail - alarms - all alarms
+- create new alarm
+- find a good metric to add an alarm for! I did one on netpackets in for my web server to prevent DOS, CPUUtil for my jump box to prevent unauthorized access, and Network out for my web server to monitor data exfiltration:
 
 
+![alarm1](https://user-images.githubusercontent.com/65420134/207937264-7c435d7a-edf0-449b-9e26-1076b72d4aac.PNG)
 
 
+![alarm2](https://user-images.githubusercontent.com/65420134/207937271-b2add768-3ab3-4be6-b42b-3795793be68f.PNG)
+
+
+![alarm3](https://user-images.githubusercontent.com/65420134/207937276-a7636779-c003-4f98-aa00-85e1c7250d16.PNG)
