@@ -145,3 +145,10 @@ Alarms:
 
 
 ![alarm3](https://user-images.githubusercontent.com/65420134/207937276-a7636779-c003-4f98-aa00-85e1c7250d16.PNG)
+
+Cloudtrail:
+
+Create new trail, management and insight events.
+
+Wait fifteen for logs to come in:
+
